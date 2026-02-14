@@ -22,3 +22,21 @@ Quick setup (Windows PowerShell):
 9. streamlit run streamlit_app.py
 
 Note: Selenium may download a chromedriver automatically via webdriver-manager. Ensure Chrome is installed.
+
+// Easy understanding->
+# LightPhish
+
+LightPhish is a lightweight phishing detection system using:
+
+• URL lexical analysis  
+• DOM feature analysis  
+• Visual perceptual hashing  
+• Stacked meta-classifier  
+
+Built using Python, Streamlit, Selenium, and Scikit-Learn.
+
+## Run
+
+pip install -r requirements.txt
+
+streamlit run streamlit_app.py
