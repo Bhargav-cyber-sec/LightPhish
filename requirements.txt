@@ -1,0 +1,17 @@
+pandas
+numpy
+scikit-learn
+joblib
+tqdm
+streamlit
+flask
+requests
+beautifulsoup4
+imagehash
+pillow
+selenium
+webdriver-manager
+tldextract
+python-dateutil
+dnspython
+whois
